@@ -1,0 +1,17 @@
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+application-local.yml
+.env
